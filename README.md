@@ -1,5 +1,8 @@
 # PRD Genie
 
+**Demo video:** [Watch the 15-minute demo]
+(https://drive.google.com/file/d/1ui7nAnRre9D4kmAhesuBdjF1MtJA9YxW/view?usp=sharing)
+
 A multi-agent pipeline that turns meeting transcripts, stakeholder notes and product briefs into structured PRDs, epics, features and user stories, without inventing requirements that nobody stated.
 
 Capstone project for *Applied Agentic AI for PMs/TPMs*. The company in the scenario (NeuronForge Technologies) is fictional.
